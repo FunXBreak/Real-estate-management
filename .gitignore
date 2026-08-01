@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.db
+views/olddashboard.py
+views/tenanttttttt.py
